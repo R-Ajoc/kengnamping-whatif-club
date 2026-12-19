@@ -1,0 +1,101 @@
+{
+  "site": {
+    "title": "The Kengnamping What-If Club",
+    "tagline": "Little what-ifs about our favorite pair, one tap at a time",
+    "logo": "images/logo.jpg"
+  },
+  "cards": [
+    {
+      "id": "romcom",
+      "question": "They were a romcom?",
+      "answers": [
+        {
+          "person": "Keng",
+          "theme": "keng",
+          "title": "Romcom Match",
+          "answer": "When Harry Met Sally (1989)",
+          "objectLabel": "Movie poster",
+          "photo": "images/keng.jpg",
+          "object": "images/when-harry-met-sally.jpg",
+          "paragraphs": [
+            "Two people who start as friends and slowly build something lasting through honest talks and steady loyalty.",
+            "Keng says what he means and settles problems directly. He is steady and protective, and he prefers private, low-key time over big public moments."
+          ],
+          "runnerUp": "Love, Rosie (2014), a story about two friends whose bond runs deep long before romance enters the picture."
+        },
+        {
+          "person": "Namping",
+          "theme": "namping",
+          "title": "Romcom Match",
+          "answer": "Coming soon",
+          "objectLabel": "Movie poster",
+          "photo": "images/namping.jpg",
+          "object": "",
+          "paragraphs": [
+            "Namping's romcom match and reasons will go here."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sorted",
+      "question": "They were sorted?",
+      "answers": [
+        {
+          "person": "Keng",
+          "theme": "keng",
+          "title": "House Match",
+          "answer": "Gryffindor",
+          "objectLabel": "House crest",
+          "photo": "images/keng.jpg",
+          "object": "images/gryffindor-crest.png",
+          "paragraphs": [
+            "Charges in with courage and heart, and stands firmly beside the people he loves."
+          ]
+        },
+        {
+          "person": "Namping",
+          "theme": "namping",
+          "title": "House Match",
+          "answer": "Slytherin",
+          "objectLabel": "House crest",
+          "photo": "images/namping.jpg",
+          "object": "images/slytherin-crest.png",
+          "paragraphs": [
+            "Three steps ahead, always composed, and quietly brilliant at reading the room."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "datenight",
+      "question": "They had a date night?",
+      "answers": [
+        {
+          "person": "Keng",
+          "theme": "keng",
+          "title": "Date Night",
+          "answer": "Coming soon",
+          "objectLabel": "Date place",
+          "photo": "images/keng.jpg",
+          "object": "",
+          "paragraphs": [
+            "Keng's date night idea will go here."
+          ]
+        },
+        {
+          "person": "Namping",
+          "theme": "namping",
+          "title": "Date Night",
+          "answer": "Coming soon",
+          "objectLabel": "Date place",
+          "photo": "images/namping.jpg",
+          "object": "",
+          "paragraphs": [
+            "Namping's date night idea will go here."
+          ]
+        }
+      ]
+    }
+  ]
+}
